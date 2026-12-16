@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 240 240">
+<title>CASA</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14C995"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<rect width="240" height="240" rx="52" fill="#06100d"/>
+<path transform="translate(24 24) scale(0.8)" fill="url(#g)" d="M123.250 14.371 L213.103 66.247 L213.103 173.753 L120.000 227.506 L26.897 173.753 L26.897 66.247 L120.000 12.494 L123.250 14.371 Z M120.000 27.506 L39.897 73.753 L39.897 166.247 L120.000 212.494 L200.103 166.247 L200.103 73.753 L120.000 27.506 Z M120.000 96.000 L170.000 124.868 L170.000 154.868 L120.000 126.000 L70.000 154.868 L70.000 124.868 L120.000 96.000 Z"/>
+</svg>
